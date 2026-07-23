@@ -19,8 +19,9 @@ frontend/dist/
 
 # Vercel / Environment / IDE
 .vercel/
-.env
-.env.local
 .idea/
-.vscode/
 *.swp
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
